@@ -1,0 +1,906 @@
+﻿<body>
+  <svg style="position:absolute;width:0;height:0" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <symbol viewBox="0 0 20 20" id="circle">
+  <circle cx="10" cy="10" r="10"></circle>
+</symbol>
+<symbol viewBox="0 0 16 16" id="arrow-clockwise">
+  <path fill-rule="evenodd" d="M8 3a5 5 0 1 0 4.546 2.914.5.5 0 0 1 .908-.417A6 6 0 1 1 8 2v1z"></path>
+  <path d="M8 4.466V.534a.25.25 0 0 1 .41-.192l2.36 1.966c.12.1.12.284 0 .384L8.41 4.658A.25.25 0 0 1 8 4.466z"></path>
+</symbol>
+<symbol viewBox="0 0 16 16" id="spinner">
+  <path d="M 9.5,1.5 C 9.5,2.32844 8.82844,3 8,3 7.17156,3 6.5,2.32844 6.5,1.5 6.5,0.67156 7.17156,0 8,0 8.82844,0 9.5,0.67156 9.5,1.5 Z M 8,13 C 7.17156,13 6.5,13.67156 6.5,14.5 6.5,15.32844 7.17156,16 8,16 8.82844,16 9.5,15.32844 9.5,14.5 9.5,13.67156 8.82844,13 8,13 Z M 14.5,6.5 C 13.67156,6.5 13,7.17156 13,8 13,8.82844 13.67156,9.5 14.5,9.5 15.32844,9.5 16,8.82844 16,8 16,7.17156 15.32844,6.5 14.5,6.5 Z M 3,8 C 3,7.17156 2.32844,6.5 1.5,6.5 0.67156,6.5 0,7.17156 0,8 0,8.82844 0.67156,9.5 1.5,9.5 2.32844,9.5 3,8.82844 3,8 Z m 0.40381,3.09619 c -0.82844,0 -1.5,0.67156 -1.5,1.5 0,0.82843 0.67156,1.5 1.5,1.5 0.82844,0 1.5,-0.67157 1.5,-1.5 0,-0.82841 -0.67159,-1.5 -1.5,-1.5 z m 9.19238,0 c -0.82844,0 -1.5,0.67156 -1.5,1.5 0,0.82843 0.67156,1.5 1.5,1.5 0.82843,0 1.5,-0.67157 1.5,-1.5 0,-0.82841 -0.67157,-1.5 -1.5,-1.5 z M 3.40381,1.90381 c -0.82844,0 -1.5,0.67156 -1.5,1.5 0,0.82844 0.67156,1.5 1.5,1.5 0.82844,0 1.5,-0.67156 1.5,-1.5 0,-0.82844 -0.67159,-1.5 -1.5,-1.5 z"></path>
+</symbol>
+
+    <symbol viewBox="0 0 18 16" id="alien"><path d="M4 0 H6 V2 H4 Z M12 0 H14 V2 H12 Z M6 2 H8 V4 H6 Z M10 2 H12 V4 H10 Z M0 4 H2 V8 H0 Z M4 4 H14 V6 H4 Z M16 4 H18 V8 H16 Z M4 6 H6 V8 H4 Z M8 6 H10 V8 H8 Z M12 6 H14 V8 H12 Z M2 8 H16 V10 H2 Z M4 10 H14 V12 H4 Z M6 12 H8 V14 H6 Z M10 12 H12 V14 H10 Z M4 14 H6 V16 H4 Z M12 14 H14 V16 H12 Z"></path></symbol>
+  </defs>
+  </svg>
+  <div class="page text-game-page text-game-group game-group logged-in has-notifications unsubscribed unnominated streak-full hide-streak safari">
+    <div class="desktop">
+      <div id="mobile-controls-holder"></div>
+      <div id="inner-page">
+          <div class="nav nav-desktop">
+    <div class="container">
+        <div class="brand"><a href="/fr"><img src="/img/logo-with-text.svg" width="190" height="65" alt="home"></a></div>
+  <div class="nav-flex">
+      <div class="nav-left">
+    <div class="left-text transform nav-menu-link" data-menu="site-menu" title="Menu">
+      Menu <i class="bi bi-chevron-down"></i>
+    </div>
+    <div class="left-text transform" title="Créer">
+      <a href="/create-quiz">Créer</a>
+    </div>
+    <div class="left-text transform" title="Aléatoire">
+      <a href="/quizzes/random?language=french">Aléatoire</a>
+    </div>
+    <div class="search-holder">
+      <input type="text" class="search-box" placeholder="Chercher des quiz, utilisateurs ou tags" autocomplete="off" name="quiz-search" role="searchbox" title="Rechercher">
+    </div>
+  </div>
+      <div class="nav-right">
+    <div class="right-button right-itm hide-logged-in hide-create-page" title="Créer un compte">
+      <button class="gold fs-14 create-account-link">Créer un compte</button>
+    </div>
+    <div class="right-button right-itm hide-logged-in hide-login-page" title="Connexion">
+      <button class="gold fs-14 login-link">Connexion</button>
+    </div>
+    
+    
+    <div class="right-itm hide-logged-out transform bell-holder launch-notifications" title="Notifications">
+      <i class="bi bi-bell-fill"></i>
+      <div class="bubble notifications">4</div>
+    </div>
+    <div class="right-itm hide-logged-out transform streak-holder">
+      <div class="streak-days">11</div>
+      <div><i class="bi-lightning-charge"></i><i class="bi-lightning-charge-fill"></i></div>
+    </div>
+    <a href="/fr/user-stats" title="Vos statistiques">
+      <div class="right-itm hide-logged-out transform badge-holder">
+        <div><i class="bi bi-shield-fill"></i></div>
+        <div class="badge-level-div ">72</div>
+      </div>
+    </a>
+    <div class="right-itm hide-logged-out transform nav-menu-link" data-menu="user-menu" title="Profil utilisateur">
+      <i class="bi bi-person-fill"></i>
+    </div>
+  </div>
+  </div>
+  <div class="nav-dropdown-holder">
+        <div class="nav-dropdown nav-menu nav-menu-left" id="site-menu">
+      
+        <div class="section">
+    <div class="item main-item">
+      
+      <div class="menu-title">Langue</div>
+      <div class="chevrons"><i class="bi bi-chevron-down"></i><i class="bi bi-chevron-right"></i></div>
+    </div>
+          <div class="sub-menu">
+        <a href="/de"><div class="item">Deutsch</div></a>
+<a href="/"><div class="item">English</div></a>
+<a href="/es"><div class="item">Español</div></a>
+<a href="/it"><div class="item">Italiano</div></a>
+<a href="/nl"><div class="item">Nederlands</div></a>
+<a href="/pl"><div class="item">Polski</div></a>
+<a href="/pt"><div class="item">Português</div></a>
+<a href="/fi"><div class="item">Suomi</div></a>
+<a href="/pages/jetpunk-languages"><div class="item">Plus...</div></a>
+      </div>
+  </div>
+  <div class="section">
+    <div class="item main-item">
+      
+      <div class="menu-title">Quiz étoilés</div>
+      <div class="chevrons"><i class="bi bi-chevron-down"></i><i class="bi bi-chevron-right"></i></div>
+    </div>
+          <div class="sub-menu">
+        <a href="/fr/propose"><div class="item">Tous les quiz étoilés</div></a>
+<a href="/fr/new-and-reset-quizzes"><div class="item">Nouveaux ou réinitialisés</div></a>
+<a href="/quizzes/random?language=french"><div class="item">Aléatoire</div></a>
+<a href="/fr/top-quizzes-by-day/"><div class="item">Meilleur du jour</div></a>
+<a href="/fr/tags/geographie"><div class="item">Géographie</div></a>
+<a href="/fr/tags/histoire"><div class="item">Histoire</div></a>
+      </div>
+  </div>
+  <div class="section">
+    <div class="item main-item">
+      
+      <div class="menu-title">Quiz des utilisateurs</div>
+      <div class="chevrons"><i class="bi bi-chevron-down"></i><i class="bi bi-chevron-right"></i></div>
+    </div>
+          <div class="sub-menu">
+        <a href="/fr/recent"><div class="item">Les plus récents</div></a>
+<a href="/fr/all"><div class="item">Tous les quiz en français</div></a>
+<a href="/fr/tags/tous"><div class="item">Tags</div></a>
+      </div>
+  </div>
+  <div class="section">
+    <div class="item main-item">
+      
+      <div class="menu-title">Créer un quiz</div>
+      <div class="chevrons"><i class="bi bi-chevron-down"></i><i class="bi bi-chevron-right"></i></div>
+    </div>
+          <div class="sub-menu">
+        <a href="/create-quiz"><div class="item">Créer un quiz</div></a>
+<a href="/create-quiz/new-click-quiz"><div class="item">Nouveau Clic Quiz</div></a>
+<a href="/create-quiz/select-map-type"><div class="item">Nouveau Carte Quiz</div></a>
+<a href="/create-quiz/new-mc-quiz"><div class="item">Nouveau QCM</div></a>
+<a href="/create-quiz/new-picture-quiz"><div class="item">Nouveau Quiz par Images</div></a>
+<a href="/create-quiz/new-point-clicker-quiz"><div class="item">New Point Clicker</div></a>
+<a href="/create-quiz/new-sudden-death-quiz"><div class="item">Nouvelle Mort subite</div></a>
+<a href="/create-quiz/new-text-quiz"><div class="item">Nouveau Quiz Textuel</div></a>
+<a href="/create-quiz/new-tile-quiz"><div class="item">Nouvelle Sélection de Tuiles</div></a>
+      </div>
+  </div>
+  <div class="section">
+    <div class="item main-item">
+      
+      <div class="menu-title">Mots mêlés</div>
+      <div class="chevrons"><i class="bi bi-chevron-down"></i><i class="bi bi-chevron-right"></i></div>
+    </div>
+          <div class="sub-menu">
+        <a href="/word-search/recent/fr"><div class="item">Puzzles récents des utilisateurs</div></a>
+<a href="/word-search/create"><div class="item">Créer des mots mêlés</div></a>
+      </div>
+  </div>
+  <div class="section">
+    <div class="item main-item">
+      
+      <div class="menu-title">Flash Cards</div>
+      <div class="chevrons"><i class="bi bi-chevron-down"></i><i class="bi bi-chevron-right"></i></div>
+    </div>
+          <div class="sub-menu">
+        <a href="/flash-cards/user-flash-cards"><div class="item">User Flash Cards</div></a>
+<a href="/create-flash-cards"><div class="item">Create Flash Cards</div></a>
+      </div>
+  </div>
+  <div class="section">
+    <div class="item main-item">
+      
+      <div class="menu-title">Blogs</div>
+      <div class="chevrons"><i class="bi bi-chevron-down"></i><i class="bi bi-chevron-right"></i></div>
+    </div>
+          <div class="sub-menu">
+        <a href="/fr/user-blogs"><div class="item">Blogs des utilisateurs</div></a>
+<a href="/fr/recent-blogs"><div class="item">Blogs récents des utilisateurs</div></a>
+<a href="/create-blog"><div class="item">Créer un blog</div></a>
+      </div>
+  </div>
+  <div class="section">
+    <div class="item main-item">
+      
+      <div class="menu-title">Plus</div>
+      <div class="chevrons"><i class="bi bi-chevron-down"></i><i class="bi bi-chevron-right"></i></div>
+    </div>
+          <div class="sub-menu">
+        <a href="/create-chart"><div class="item">Créer un graphique</div></a>
+<a href="/minigames"><div class="item">Mini-Jeux</div></a>
+<a href="/fr/anecdotes"><div class="item">Anecdotes</div></a>
+<a href="/fr/citations"><div class="item">Citations</div></a>
+      </div>
+  </div>
+  <div class="section">
+    <div class="item main-item">
+      
+      <div class="menu-title">À propos de JetPunk</div>
+      <div class="chevrons"><i class="bi bi-chevron-down"></i><i class="bi bi-chevron-right"></i></div>
+    </div>
+          <div class="sub-menu">
+        <a href="/about"><div class="item">À propos de nous</div></a>
+<a href="/contact"><div class="item">Nous contacter</div></a>
+<a href="/info/jetpunk-change-log"><div class="item">Journal des modifications</div></a>
+<a href="/premium"><div class="item">JetPunk Premium</div></a>
+<a href="/users/baptistegorce/blog/un-nouveau-partenaire-pour-la-plantation-darbres"><div class="item">Plantation d'arbres</div></a>
+<a href="/site-map"><div class="item">Site Map</div></a>
+<a href="/terms-of-service"><div class="item">Terms of Service</div></a>
+      </div>
+  </div>
+  <div class="section">
+    <div class="item main-item bookmark-link">
+      
+      <div class="menu-title">Ajouter cette page aux favoris</div>
+      <div class="chevrons"></div>
+    </div>
+    
+  </div>
+  <div class="section">
+    <div class="item main-item" id="dark-mode-menu">
+      
+      <div class="menu-title">  <div class="checkbox-holder">
+    <div class="checkbox">
+      <input type="checkbox" id="chk-dark-mode">
+      <label for="chk-dark-mode"></label>
+    </div>
+    <div class="checkbox-text">Mode sombre</div>
+  </div></div>
+      <div class="chevrons"></div>
+    </div>
+    
+  </div>
+    </div>
+    
+    
+    <div class="nav-dropdown nav-menu nav-menu-right" id="user-menu">
+        <div class="header d-flex align-center">
+          
+          <div>Phenyleon</div>
+        </div>
+        <a href="/your-account">
+      <div class="section">
+        <div class="item main-item">
+          <div class="chevrons"></div>
+          <div class="menu-title">Votre compte</div>
+        </div>
+        
+      </div></a><a href="/fr/user-stats">
+      <div class="section">
+        <div class="item main-item">
+          <div class="chevrons"></div>
+          <div class="menu-title">Vos statistiques</div>
+        </div>
+        
+      </div></a><a href="/users/phenyleon">
+      <div class="section">
+        <div class="item main-item">
+          <div class="chevrons"></div>
+          <div class="menu-title">Votre profil public</div>
+        </div>
+        
+      </div></a><a href="/users/phenyleon/playlists/">
+      <div class="section">
+        <div class="item main-item">
+          <div class="chevrons"></div>
+          <div class="menu-title">Vos playlists</div>
+        </div>
+        
+      </div></a><a href="/your-challenges">
+      <div class="section">
+        <div class="item main-item">
+          <div class="chevrons"></div>
+          <div class="menu-title">Vos défis</div>
+        </div>
+        
+      </div></a><a href="/share-scores">
+      <div class="section">
+        <div class="item main-item">
+          <div class="chevrons"></div>
+          <div class="menu-title">Share Scores</div>
+        </div>
+        
+      </div></a>
+      <div class="section">
+        <div class="item main-item">
+          <div class="chevrons"><i class="bi bi-chevron-down"></i><i class="bi bi-chevron-left"></i></div>
+          <div class="menu-title">Quiz</div>
+        </div>
+        <div class="sub-menu"><a href="/create-quiz"><div class="item">Créer un quiz</div></a><a href="/user-quizzes/2279293"><div class="item">Vos quiz en ligne</div></a><a href="/user-analytics"><div class="item">Statistiques de vos quiz</div></a><a href="/your-favorite-quizzes"><div class="item">Quiz favoris</div></a><a href="/recent-taken-quizzes"><div class="item">Quiz récemment pris</div></a><a href="/user-subscriptions"><div class="item">Vos abonnements</div></a></div>
+      </div>
+      <div class="section">
+        <div class="item main-item">
+          <div class="chevrons"><i class="bi bi-chevron-down"></i><i class="bi bi-chevron-left"></i></div>
+          <div class="menu-title">Mots mêlés</div>
+        </div>
+        <div class="sub-menu"><a href="/word-search/create"><div class="item">Créer des mots mêlés</div></a><a href="/word-search/users/2279293"><div class="item">Vos puzzles</div></a></div>
+      </div>
+      <div class="section">
+        <div class="item main-item">
+          <div class="chevrons"><i class="bi bi-chevron-down"></i><i class="bi bi-chevron-left"></i></div>
+          <div class="menu-title">Blogs</div>
+        </div>
+        <div class="sub-menu"><a href="/create-blog"><div class="item">Éditer votre blog</div></a><a href="/users/phenyleon/blog"><div class="item">Votre blog</div></a><a href="/blog-feed"><div class="item">Votre fil personnalisé</div></a></div>
+      </div>
+      <div class="section logout-link">
+        <div class="item main-item">
+          <div class="chevrons"></div>
+          <div class="menu-title">Déconnexion</div>
+        </div>
+        
+      </div>
+    </div>
+    <div class="nav-dropdown" id="notification-preview"></div>
+  </div>
+  
+    </div>
+  </div>
+        <div class="container">
+          <!--<div class='jetpunk-will-be-down top-warning'>
+            <p>JetPunk will be down briefly at 8:00PM EST (5:00PM PST, 1:00AM GST).  Please finish all quizzes before then.</p>
+          </div>-->
+          <div class="adblock-user top-warning"></div>
+          
+          
+        </div>
+        <div class="hide-adblock">
+          <div class="container content">
+            
+              <div class="two-col-page">
+    <div class="left-col text-game-content">
+      <div class="desktop-content">
+          
+  
+  <div class="quiz-container  pre-quiz">
+      <div class="connection-error"></div>
+  <div class="quiz-top">
+    <div class="thumb"><img src="https://www.jetpunk.com//img/user-img/92/925fd5fd26-235.webp" width="130" fetchpriority="high" height="130" alt="thumbnail"></div>
+    <div class="thumb-right">
+      <h1>Nombre 1 - Culture générale</h1>
+      <div class="instructions">
+        Pouvez-vous répondre à ces questions de culture générale en lien avec le nombre 1 ?
+      </div>
+      
+      <div class="caveats"><div class="caveat">Essayez aussi les autres quiz de la <a href="https://www.jetpunk.com/series/1462516/nombres-culture-generale">série</a>.</div></div>
+    </div>
+  </div>
+  <div id="quiz-info-flex" class="mt-2">
+    <div id="quiz-and-user-info" class="bc-d bw-1 br-1">
+      <div id="user-info-box" class="bc-d bbw-1">
+        <div class="d-flex align-center">
+          <div class="fs-16">Créé par</div>
+          <div class="fs-18 ml-1 bold user-popup" data-uid="1462516">Dominion <a class="premium-link" href="/premium"><i class="bi bi-emoji-smile"></i></a></div>
+        </div>
+        <div class="mt-2">
+          <a href="/users/dominion"><button class="btn-sm">Profil</button></a>
+          <a href="/user-quizzes/1462516"><button class="btn-sm">Quiz</button></a>
+          <button class="unsubscribe btn-sm"><i class="bi bi-check-circle"></i> déjà abonné</button>
+          <button class="subscribe btn-sm blue">S'abonner?</button>
+        </div>
+      </div>
+        <div id="quiz-info-box">
+      <div class="d-flex align-center">
+    <div class="featured-holder">Quiz étoilé <i class="bi bi-star-fill star-color"></i></div>
+    <div class="ml-2"><button class="btn-sm" id="btn-add-playlist-1">+ Playlist</button></div>
+  </div>
+    <div class="d-flex align-center mt-3">
+      <div class="mr-1">Évaluation:</div>
+        <div class="star-holder"><i class="bi-star " data-n="1"></i>
+<i class="bi-star " data-n="2"></i>
+<i class="bi-star " data-n="3"></i>
+<i class="bi-star " data-n="4"></i>
+<i class="bi-star " data-n="5"></i></div>
+  <div class="unrate hide"><i class="bi bi-x-circle"></i></div>
+    </div>
+    <div class="mt-2">Dernière actualisation : 17 septembre 2026</div>
+    <div id="best-score-msg" class="mt-2">Vous n'avez pas encore tenté ce quiz.</div>
+    <div class="more-quiz-info-link mt-2"><span class="link-like">Informations additionnelles concernant ce quiz &gt;&gt;</span></div>
+    <div class="more-quiz-info">
+        <table class="standard-table">
+    <tbody>
+      <tr><td>Première soumission</td><td>17 septembre 2026</td></tr>
+<tr><td>Nombre de tentatives</td><td><span class="times-taken">166</span></td></tr>
+<tr><td>Score moyen</td><td><span class="average-score-more-info">75,0%</span></td></tr>
+    </tbody>
+  </table>
+      <div class="mt-3">
+        <a href="/user-quizzes/1462516/nombre-1-culture-generale/stats">Statistiques - quiz et réponses &gt;&gt;</a>
+      </div>
+      <div class="mt-3">
+        <a href="/user-quizzes/1462516/nombre-1-culture-generale/shared-scores">Shared scores &gt;&gt;</a>
+      </div>
+    </div>
+  </div>
+    </div>
+    <div id="quiz-info-ad">
+        <div class="placement-outer">
+    <div class="placement-inner placement-300-250-1" style="width: 300px; height: 250px">
+        <a href="/premium" class="beg-wrapper">
+          <div class="beg-300" style="height: 250px;">
+            <div class="fs-28">JetPunk Premium!</div>
+            <div class="fs-16 mt-3">Support JetPunk with our ad free experience.</div>
+            <div class="mt-3 italic">As low as $1.11/month</div>
+            <div class="mt-4">
+              <button class="gold">Buy today</button>
+            </div>
+          </div>
+        </a></div>
+  </div>
+    </div>
+  </div>
+    <div id="start-button-holder" class="show-conditional show-pre" style="">
+    <button class="green" id="start-button" title="Faire le quiz (Ctrl+Shift+S)">
+      <span>Faire le quiz</span>
+      <i class="bi bi-play-fill"></i>
+    </button>
+  </div>
+    <div class="show-conditional show-active" style="display: none;">
+    <div id="quiz-controls-holder">
+      <div id="quiz-controls">
+        <div id="quiz-controls-table">
+            <div class="timer-cell">
+    <div class="timer show-conditional show-active" style="display: none;">4:30</div>
+    <button class="red btn-sm give-up show-conditional show-active" style="display: none;">Abandonner?</button>
+  </div>
+    <div class="control-icons" id="control-icons-phone">
+    <i class="bi bi-plus-circle show-mobile-options" title="Show Options"></i>
+    <i class="bi bi-dash-circle hide-mobile-options hide" title="Hide Options"></i>
+  </div>
+  <div class="control-icons" id="control-icons-desktop">
+    <i class="bi bi-pause-circle pause-quiz" title="Mettre en pause"></i>
+    <i class="bi bi-clock stop-timer" title="Faire le quiz sans chrono"></i>
+    <i class="bi bi-question-circle show-quiz-help" title="Aide"></i>
+  </div>
+          <div class="right-of-timer show-conditional show-active" style="display: none;">
+            <div class="answer-box-text">
+              Entrez votre réponse ici
+            </div>
+            <div class="d-flex align-center">
+              <div id="answer-box-holder">
+                <input id="txt-answer-box" type="text" autocomplete="off" name="stopitchrome" autocorrect="off">
+              </div>
+              
+            </div>
+            <div id="guessed-line">
+              <div id="current-score">
+                <div id="num-guessed">0</div><div>&nbsp;/&nbsp;20 trouvés</div>
+              </div>
+              
+              <div id="already-guessed"></div>
+            </div>
+          </div>
+        </div>
+          <div id="mobile-options">
+    <div class="inner">
+      <button class="btn-sm pause-quiz blue"><i class="bi bi-pause-circle"></i> Pause</button>
+      <button class="btn-sm stop-timer gold"><i class="bi bi-clock"></i> Temps illimité</button>
+      <button class="btn-sm show-quiz-help green"><i class="bi bi-question-circle"></i> Aide</button>
+      
+    </div>
+  </div>
+      </div>
+    </div>
+  </div>
+    <div id="post-quiz-controls-holder" class="show-conditional show-post" style="display: none;">
+    <div class="timer-cell-used">
+      Temps utilisé
+      <div class="timer">00:00</div>
+    </div>
+    <div class="timer-cell-best">
+      Meilleur Temps
+      <div class="timer">00:00</div>
+    </div>
+  </div>
+  <div id="pause-holder" class="show-conditional show-paused mb-2 mt-2" style="display: none;">
+    <div>Ce quiz a été mis en pause. Vous avez <span class="pauses-left"></span>.</div>
+    <div>
+      <button class="unpause-quiz green">Reprendre <i class="bi bi-play-fill"></i></button>
+    </div>
+  </div>
+      <div id="post-game-streak"></div>
+  <div id="post-game-boxes" class="show-conditional show-post clear-fix" style="display: none;">
+    <div class="post-game-left">
+        <div id="stat-box">
+    <div class="copy-holder">
+      <div id="copy-result-status" class="invisible">Copied!</div>
+      <div id="copy-result" class="ml-1"><i class="bi bi-copy"></i></div>
+    </div>
+    <div class="head">Résultats</div>
+    <div class="line">Votre score est de <span class="big"><span class="user-score"></span>/<span class="num-answers"></span> = <span class="big user-percent"></span>%</span></div>
+    <div class="line">
+    <span id="unmaxed-line">Il bat ou égale </span>
+    <span class="user-percentile"></span>% des joueurs
+    <span id="maxed-line">ont aussi obtenu 100%</span>
+    </div>
+    <div class="line">Le résultat moyen est <span class="average-score"></span></div>
+    <div class="line">
+      Votre meilleur score est de
+      <span class="user-high"></span>.
+      <span class="user-high-status best-score-status-animated"></span>
+    </div>
+    <div class="line best-time">
+      Votre temps le plus rapide est
+      <span class="user-best-time"></span>.
+      <span class="user-best-time-status best-score-status-animated"></span>
+    </div>
+    <div class="line more">
+      <div><a href="/user-quizzes/1462516/nombre-1-culture-generale/stats" target="blank">plus &gt;&gt;</a></div>
+      <div><a href="/user-quizzes/1462516/nombre-1-culture-generale/shared-scores" rel="nofollow" target="blank">Statistiques de vos amis &gt;&gt;</a></div>
+    </div>
+  </div>
+    </div>
+    <div class="post-game-right">
+      <div id="points-box"></div>
+      <div id="level-box"></div>
+    </div>
+    
+  </div>
+  <div class="retake-container show-conditional show-post" style="display: none;">
+    <div class="mt-2 mb-4">
+       <button id="retake-quiz" class="green"><i class="bi bi-arrow-repeat"></i>Refaire ce quiz</button>  <button id="btn-launch-challenge" class="gold"><i class="bi bi-person-plus-fill"></i>Défier un ami</button>
+    </div>
+    <div id="post-quiz-create-account" class="post-quiz-create-account br-1 bc-d bw-1 create-account-content hide"></div>
+  </div>
+  <div id="post-game-playlist"></div>
+    <div id="challenge-status" class="fs-16 mt-2 hide"></div>
+      <div id="scroll-start"></div>
+  <div id="grid-outer" class=" show-conditional show-pre show-active show-error show-post" style="">
+    
+    <div id="grid" style="">
+      <table>
+        <tbody><tr>
+<td class="block-holder">  <table class="block">
+    <tbody><tr>  <td class="gx1">
+    <div class="h">Indice</div>
+  </td>
+  <td class="gx1">
+    <div class="h">Réponse</div>
+  </td></tr>
+<tr>  <td class="gx2">
+    <div class="h">Camelidé n'ayant qu'une seule bosse</div>
+  </td>
+  <td class="gx2 gxh answer-7hd94scT answer-display" data-answer="7hd94scT">
+    <div class="h">dromadaire</div>
+  </td></tr>
+<tr>  <td class="gx2">
+    <div class="h">Souvent considérée comme la catégorie reine du sport automobile</div>
+  </td>
+  <td class="gx2 gxh answer-MKDBoiuP answer-display" data-answer="MKDBoiuP">
+    <div class="h">Formule 1</div>
+  </td></tr>
+<tr>  <td class="gx2">
+    <div class="h">Le nom de ce jeu doit être prononcé lorsqu'il ne nous reste qu'une carte</div>
+  </td>
+  <td class="gx2 gxh answer-FZwh45Vo answer-display" data-answer="FZwh45Vo">
+    <div class="h">Uno</div>
+  </td></tr>
+<tr>  <td class="gx2">
+    <div class="h">Créature de la mythologie grecque n'ayant qu'un œil</div>
+  </td>
+  <td class="gx2 gxh answer-qJGZT9K5 answer-display" data-answer="qJGZT9K5">
+    <div class="h">cyclope</div>
+  </td></tr>
+<tr>  <td class="gx2">
+    <div class="h">Roman dans lequel on peut lire par 2 fois "Tous pour un, un pour tous"</div>
+  </td>
+  <td class="gx2 gxh answer-hahsXyQm answer-display" data-answer="hahsXyQm">
+    <div class="h"><i>Les Trois Mousquetaires</i></div>
+  </td></tr>
+<tr>  <td class="gx2">
+    <div class="h">Carte à jouer correspondant au nombre 1</div>
+  </td>
+  <td class="gx2 gxh answer-uXpaFxcf answer-display" data-answer="uXpaFxcf">
+    <div class="h">as</div>
+  </td></tr>
+<tr>  <td class="gx2">
+    <div class="h">Verre de lunette unique</div>
+  </td>
+  <td class="gx2 gxh answer-gcr3R8TG answer-display" data-answer="gcr3R8TG">
+    <div class="h">monocle</div>
+  </td></tr>
+<tr>  <td class="gx2">
+    <div class="h">Il a dit "C'est un petit pas pour [un] homme, [mais] un bond de géant pour l'humanité"</div>
+  </td>
+  <td class="gx2 gxh answer-teSedFgc answer-display" data-answer="teSedFgc">
+    <div class="h">Neil Armstrong</div>
+  </td></tr>
+<tr>  <td class="gx2">
+    <div class="h">Ce qu'il y a en 1 seul exemplaire dans le monothéisme</div>
+  </td>
+  <td class="gx2 gxh answer-A2UIJQGS answer-display" data-answer="A2UIJQGS">
+    <div class="h">Dieu</div>
+  </td></tr>
+<tr>  <td class="gx2">
+    <div class="h">Ce de quoi l'on peut "faire la une"</div>
+  </td>
+  <td class="gx2 gxh answer-qGGHXs9g answer-display" data-answer="qGGHXs9g">
+    <div class="h">journal</div>
+  </td></tr>
+<tr>  <td class="gx2">
+    <div class="h">Les elfes en ont 3, les nains 7, les humains 9 là où Sauron en a 1 unique</div>
+  </td>
+  <td class="gx2 gxh answer-RMCJTFx9 answer-display" data-answer="RMCJTFx9">
+    <div class="h">anneau de pouvoir</div>
+  </td></tr>
+<tr>  <td class="gx2">
+    <div class="h">Régime juridique qui autorise un unique contrat de mariage concomitant</div>
+  </td>
+  <td class="gx2 gxh answer-UhUQxTpW answer-display" data-answer="UhUQxTpW">
+    <div class="h">monogamie</div>
+  </td></tr>
+<tr>  <td class="gx2">
+    <div class="h">Domaine dans lequel on retrouve des "avant-premières"</div>
+  </td>
+  <td class="gx2 gxh answer-Gbp5xQFc answer-display" data-answer="Gbp5xQFc">
+    <div class="h">cinéma | théâtre</div>
+  </td></tr>
+<tr>  <td class="gx2">
+    <div class="h">Groupe de musique électronique français ayant créé la chanson <i>One more time</i></div>
+  </td>
+  <td class="gx2 gxh answer-fAaDRt6v answer-display" data-answer="fAaDRt6v">
+    <div class="h">Daft Punk</div>
+  </td></tr>
+<tr>  <td class="gx2">
+    <div class="h">Jeu de plateau à 1 joueur où l'on déplace des pions afin de les supprimer</div>
+  </td>
+  <td class="gx2 gxh answer-vQX79MNn answer-display" data-answer="vQX79MNn">
+    <div class="h">Solitaire</div>
+  </td></tr>
+<tr>  <td class="gx2">
+    <div class="h">Manga où l'on suit Luffy recherchant le trésor ultime afin de devenir roi des pirates</div>
+  </td>
+  <td class="gx2 gxh answer-HRepYGm4 answer-display" data-answer="HRepYGm4">
+    <div class="h"><i>One Piece</i></div>
+  </td></tr>
+<tr>  <td class="gx2">
+    <div class="h">Boys band emblématique des années 2010 auquel appartenait notamment Harry Styles</div>
+  </td>
+  <td class="gx2 gxh answer-8u69xvqC answer-display" data-answer="8u69xvqC">
+    <div class="h">One Direction</div>
+  </td></tr>
+<tr>  <td class="gx2">
+    <div class="h">Sous-type de grippe responsable des grippes espagnoles (1918)  et porcines (2009)</div>
+  </td>
+  <td class="gx2 answer-dR4xjFKA answer-display" data-answer="dR4xjFKA">
+    <div class="h">grippe <span class="underline"><span class="blank">H1N1</span></span></div>
+  </td></tr>
+<tr>  <td class="gx2">
+    <div class="h">Écrivain italien portant le prénom Primo et auteur de <i>Si c'est un homme</i></div>
+  </td>
+  <td class="gx2 gxh answer-cepivIft answer-display" data-answer="cepivIft">
+    <div class="h">Primo Levi</div>
+  </td></tr>
+<tr>  <td class="gx2">
+    <div class="h">Film de Steven Spielberg se déroulant dans un monde virtuel assimilable à un jeu vidéo</div>
+  </td>
+  <td class="gx2 answer-Qu79Afby answer-display" data-answer="Qu79Afby">
+    <div class="h"><i><span class="underline"><span class="blank">Ready</span></span> <span class="underline"><span class="blank">Player</span></span> <span class="underline"><span class="blank">One</span></span></i></div>
+  </td></tr>
+  </tbody></table></td>
+</tr>
+      </tbody></table>
+    </div>
+  </div>
+      <div id="stat-table-outer" class="show-conditional show-post" style="display: none;"></div>
+  <div id="did-you-know" class="mt-5 mb-3 fs-16 br-1 lh-15 hide"></div>
+  <div id="daily-autoplay" class="bw-1 bc-d br-1 p-3 mt-4 hide"></div>
+  <div class="mt-4">
+      <div class="placement-outer">
+    <div class="placement-inner placement-728-90-1" style="width: 728px; height: 90px">
+         <a href="/premium" class="beg-wrapper">
+            <div class="beg-728" style="height: 90px;">
+              <div>
+                <div class="fs-28">JetPunk Premium</div>
+                <div class="fs-16 mt-1">Click here to go ad free today.</div>
+              </div>
+            </div>
+          </a></div>
+  </div>
+  </div>
+  <div class="beg-box post-quiz-save-stats-beg hide-logged-in mb-2 p-3 br-1">
+    <div class="fs-20 bold text-center">Save Your Stats</div>
+    <div class="mt-2 text-center"><button class="green create-account-link" data-ab="showHateAds">Créer un compte</button></div>
+  </div>
+    
+  <div class="bc-d br-1 bw-1 p-3 mt-4 mb-2" style="max-width: 600px;">
+    <div class="fs-20 bold">Suggestions de quiz</div>
+    <div class="fp-quizzes" id="suggested-quizzes">
+        <div class="quiz quiz-margin">
+    <div class="thumb"><a href="/user-quizzes/61345/capitales-de-l-europe"><img width="90" height="90" src="https://www.jetpunk.com//img/user-img/fd/fd6a1b1c91-235.webp"></a></div>
+    <div class="thumb-right">
+      <div class="title"><a href="/user-quizzes/61345/capitales-de-l-europe">Capitales d'Europe - Quiz</a></div>
+      <div class="description">Essayez de nommer toutes les capitales de l'Europe.</div>
+    </div>
+  </div>
+  <div class="quiz quiz-margin">
+    <div class="thumb"><a href="/user-quizzes/139806/carte-du-monde-sans-20-pays-aleatoires"><img width="90" height="90" src="https://www.jetpunk.com//img/user-img//59/596fc1e6df-235.webp"></a></div>
+    <div class="thumb-right">
+      <div class="title"><a href="/user-quizzes/139806/carte-du-monde-sans-20-pays-aleatoires">Carte du Monde sans 20 pays aléatoires</a></div>
+      <div class="description">20 pays aléatoires sont manquants sur cette carte du monde ! Pouvez-vous les indentifier ?</div>
+    </div>
+  </div>
+  <div class="quiz quiz-margin">
+    <div class="thumb"><a href="/user-quizzes/270530/la-reponse-est-un-element-chimique"><img width="90" height="90" src="https://www.jetpunk.com//img/user-img/95/957ba70d18-235.webp"></a></div>
+    <div class="thumb-right">
+      <div class="title"><a href="/user-quizzes/270530/la-reponse-est-un-element-chimique">La Réponse est un élément chimique</a></div>
+      <div class="description">En lisant les indices vous ne le soupçonnerez peut-être pas, mais chaque réponse est un élément chimique.</div>
+    </div>
+  </div>
+  <div class="quiz quiz-margin">
+    <div class="thumb"><a href="/user-quizzes/1462516/nombre-6-culture-generale"><img width="90" height="90" src="https://www.jetpunk.com//img/user-img//ef/ef29624817-235.webp"></a></div>
+    <div class="thumb-right">
+      <div class="title"><a href="/user-quizzes/1462516/nombre-6-culture-generale">Nombre 6 - Culture générale</a></div>
+      <div class="description">Pouvez-vous répondre à ces questions de culture générale en lien avec le nombre 6 ?</div>
+    </div>
+  </div>
+    </div>
+    <div style="margin-top: 12px;" class="d-flex justify-between">
+      <div>
+        <a href="/quizzes/random?language=french"><button class="blue btn-sm" id="refresh-suggested">Aléatoire</button></a>
+        <a href="nombre-1-culture-generale/suggestions"><button class="green btn-sm" id="refresh-suggested">Plus &gt;</button></a>
+      </div>
+      <button class="blue btn-sm" id="btn-refresh-suggested">Rafraîchir <i class="bi bi-arrow-clockwise"></i></button>
+    </div>
+  </div>
+    <div id="comments-container">
+    <div class="comments-outer hide-pause">
+      <div class="fs-20 bold mb-2">2 Commentaires</div>
+      <button class="btn-sm show-comments">Afficher les commentaires &gt;</button>
+      <div class="comments comment-toggle">
+          <div class="comment d0 no-quizzes" id="comment2100674" data-utc="1789999284" data-id="2100674">
+    <div class="top-line">
+      <div class="th"><i class="bi bi-heart" '=""></i></div>
+       
+      <div class="sn user-popup" data-uid="1965190"><a href="/users/corentin62">Corentin62</a></div>
+      <div class="pts">+2</div>
+      <div class="lvl">Niveau 19</div>
+      <div class="dt" title="2026-09-21 10:01:24 (ET / Heure du serveur)">21 sep 2026</div>
+      <div class="cp"><i class="bi bi-dash-square"></i></div>
+    </div>
+    <div class="text">solitaire = pion ??</div>
+    <div class="bottom-line"><span class="report">signaler</span><span class="reply">répondre</span></div>
+    
+  </div>
+  
+        <div class="children" id="children-2100674">
+            <div class="comment bc-d btw-1 d1 owner" id="comment2100697" data-utc="1790000289" data-id="2100697">
+    <div class="top-line">
+      <div class="th"><i class="bi bi-heart" '=""></i></div>
+      <div class="sm"><a href="/premium"><i class="bi bi-emoji-smile"></i></a></div>
+      <div class="sn user-popup" data-uid="1462516"><a href="/users/dominion">Dominion</a></div>
+      <div class="pts">+2</div>
+      <div class="lvl">Niveau 70</div>
+      <div class="dt" title="2026-09-21 10:18:09 (ET / Heure du serveur)">21 sep 2026</div>
+      
+    </div>
+    <div class="text">En effet, je parle ici du jeu sur un plateau et non du jeu de cartes, afin de ne pas surcharger le quiz de questions portant sur les cartes et apporter un peu de difficulté !</div>
+    <div class="bottom-line"><span class="report">signaler</span><span class="reply">répondre</span></div>
+    
+  </div>
+  
+        </div>
+      </div>
+      <div class="pt-3 pb-4 comment-toggle" id="comment-buttons">
+        <button class="btn-sm" id="btn-add-comment">Commentez</button>
+      </div>
+    </div>
+  </div>
+  </div>
+      </div>
+    </div>
+    <div class="right-col">
+        <div class="side-box">
+      <div class="orange-box" id="hot-quizzes">
+    <div class="header">
+      <i class="bi bi-fire"></i> Nouveau et populaire
+      <select id="sel-hot-language" class="form-control">
+        <option value="all">all</option>
+<option value="german">de</option>
+<option value="english">en</option>
+<option value="spanish">es</option>
+<option value="finnish">fi</option>
+<option selected="" value="french">fr</option>
+<option value="italian">it</option>
+<option value="dutch">nl</option>
+<option value="polish">pl</option>
+<option value="portuguese">pt</option>
+      </select>
+    </div>
+    <div class="body">
+        <div class="quiz-list">
+    <div><a href="/user-quizzes/25916/zones-les-plus-peuplees-sur-une-carte-du-monde-foire-aux-points">Zones les plus peuplées sur une carte du monde - Foire aux points</a></div>
+<div><a href="/quizzes/pays-du-monde">Pays du Monde</a></div>
+<div><a href="/user-quizzes/1376293/test-de-rapidite-aller-de-1-a-100-en-chiffres">Test de Rapidité :  Allez de 1 à 100</a></div>
+<div><a href="/user-quizzes/6121/pays-d-afrique">Pays d'Afrique</a></div>
+<div><a href="/user-quizzes/61345/etats-des-etats-unis">États des États-Unis</a></div>
+<div><a href="/user-quizzes/61345/culture-generale-quiz-23">Culture générale - Quiz #23</a></div>
+<div><a href="/user-quizzes/6121/pays-d-asie">Pays d'Asie</a></div>
+<div><a href="/user-quizzes/61345/pays-par-image-de-drapeau-partiel-1">Pays par images partielles de drapeaux #1</a></div>
+<div><a href="/user-quizzes/176134/pays-ayant-megapoles">Pays ayant des mégapoles</a></div>
+<div><a href="/user-quizzes/331916/silhouettes-de-films-des-annees-1980">Silhouettes de films des années 1980</a></div>
+<div><a href="/user-quizzes/1376293/voyages-entre-pays-aleatoires">Voyages entre pays aléatoires</a></div>
+<div><a href="/user-quizzes/1723008/numeros-1-du-top-50-annees-1970">Numéros 1 du Top 50 - Années 1970</a></div>
+  </div>
+    <div class="mt-2 buttons2">
+    <div><a href="/quizzes/random?language=french"><button class="btn-sm">Aléatoire</button></a></div>
+    <div><a href="/fr/top-quizzes-by-day/"><button class="btn-sm">Meilleur du jour</button></a></div>
+    
+  </div>
+    </div>
+  </div>
+  </div>
+  <div class="side-box">
+      <div class="placement-outer">
+    <div class="placement-inner placement-300-250-2" style="width: 300px; height: 250px">
+        <div class="beg-300-2" style="height: 250px;">
+          <div class="fs-28">You are Blocking Ads</div>
+          <div class="fs-16 mt-3 lh-15">Please consider supporting us by allowing ads on JetPunk</div>
+        </div></div>
+  </div>
+  </div>
+  <div class="side-box">
+        <div class="orange-box hide-live-box" id="tags-for-quiz">
+    <div class="header">Quiz similaires par tag <i class="bi-chevron-up"></i></div>
+    <div class="body">
+        <a href="/fr/tags/culture-generale">
+    <button class="btn-sm">Culture Générale</button>
+  </a>
+  <a href="/fr/tags/mathematiques">
+    <button class="btn-sm">Mathématiques</button>
+  </a>
+  <a href="/fr/tags/sciences">
+    <button class="btn-sm">Sciences</button>
+  </a>
+    </div>
+  </div>
+    <div class="orange-box hide-live-box" id="series-for-quiz">
+    <div class="header">Nombres - Culture générale <i class="bi-chevron-up"></i></div>
+    <div class="body">
+      <div class="description">Une série de quiz par Dominion</div>
+      <div class="quiz-list">
+        <div><a href="/user-quizzes/1462516/nombre-0-culture-generale">Nombre 0 - Culture générale</a></div>
+<div class="current-quiz">...</div>
+<div><a href="/user-quizzes/1462516/nombre-2-culture-generale">Nombre 2 - Culture générale</a></div>
+<div><a href="/user-quizzes/1462516/nombre-3-culture-generale">Nombre 3 - Culture générale</a></div>
+<div><a href="/user-quizzes/1462516/nombre-4-culture-generale">Nombre 4 - Culture générale</a></div>
+      </div>
+      <div class="series-buttons">
+        <div><a href="/user-quizzes/1462516/nombre-0-culture-generale"><button class="btn-sm"><i style="font-size: 12px; margin-left: -4px " class="bi bi-chevron-left"></i><span>Précédent</span></button></a></div>
+        <div><a href="/series/1462516/nombres-culture-generale"><button class="btn-sm">Tout afficher</button></a></div>
+        <div><a href="/user-quizzes/1462516/nombre-2-culture-generale"><button class="btn-sm"><span>Suivant<span><i style="font-size: 12px; margin-right: -4px" class="bi bi-chevron-right"></i></span></span></button></a></div>
+      </div>
+    </div>
+  </div>
+  </div>
+        <div class="sticky">
+      <div class="side-box">
+      <div class="placement-outer">
+    <div class="placement-inner placement-300-250-3" style="width: 300px; height: 250px">
+      
+    </div>
+  </div>
+  </div>
+  <div class="side-box">
+      <div class="placement-outer">
+    <div class="placement-inner placement-300-250-4" style="width: 300px; height: 250px">
+      
+    </div>
+  </div>
+  </div>
+  <div class="side-box">
+    
+  </div>
+  </div>
+    </div>
+  </div>
+          </div>
+        </div>
+          <div class="footer">
+    <div>Copyright H Brothers Inc., 2008–2026</div>
+    <div class="mt-2">
+      
+    </div>
+    <div class="mt-2">
+      <a href="/contact"><i class="bi bi-chat-text"></i> Nous contacter</a> | <span class="link-like go-to-top"><i class="bi bi-arrow-up"></i> Retour en haut de page</span> | <a href="?device=phone" rel="nofollow"><i class="bi bi-phone"></i> Passer à la version mobile</a>
+    </div>
+    
+  </div>
+      </div>
+      <div id="overlay-mask-new"></div>
+      <div id="overlay-new"></div>
+    </div> <!-- end deviceClass -->
+  </div> <!-- end pageClass -->
+  <script type="text/javascript">
+    var _page = {"data":{"quizId":2268386,"subscribeUser":1462516,"superTables":[],"nominations":0,"subscribeScreen":"Dominion","subscribeQorB":"quiz","quiz":{"id":2268386,"user":1462516,"seconds":270,"whatkind":"v","private":0,"preview":false,"moderate":false,"numquestions":20,"allIds":null,"dykTag":"","language":"french","url":"nombre-1-culture-generale","ownerScreen":"Dominion","challenge":null,"rating":null,"searchlevel":1,"answerBoxText":"Entrez votre r\u00e9ponse ici","mobileMode":"default","yellowBox":false,"customType":"","subType":"","numWhammies":0,"whammies":[],"answers":[{"id":"7hd94scT","display":"dromadaire","typeins":[{"val":"DROM+ADAIRE","mode":"r"}],"cols":["Camelid\u00e9 n'ayant qu'une seule bosse","dromadaire"]},{"id":"MKDBoiuP","display":"Formule 1","typeins":[{"val":"^(LA)?FO?R?M?U?L?E?1","mode":"r"}],"cols":["Souvent consid\u00e9r\u00e9e comme la cat\u00e9gorie reine du sport automobile","Formule 1"]},{"id":"FZwh45Vo","display":"Uno","typeins":[{"val":"^(LE)?UNO","mode":"r"}],"cols":["Le nom de ce jeu doit \u00eatre prononc\u00e9 lorsqu'il ne nous reste qu'une carte","Uno"]},{"id":"qJGZT9K5","display":"cyclope","typeins":[{"val":"C[IY]CLOPE","mode":"r"}],"cols":["Cr\u00e9ature de la mythologie grecque n'ayant qu'un \u0153il","cyclope"]},{"id":"hahsXyQm","display":"\u003Ci\u003ELes Trois Mousquetaires\u003C\/i\u003E","typeins":[{"val":"(3|TROIS)MOUSQUET+AIRES","mode":"r"}],"cols":["Roman dans lequel on peut lire par 2 fois \"Tous pour un, un pour tous\"","\u003Ci\u003ELes Trois Mousquetaires\u003C\/i\u003E"]},{"id":"uXpaFxcf","display":"as","typeins":[{"val":"^([DL]E?S?|UN)?AS","mode":"r"}],"cols":["Carte \u00e0 jouer correspondant au nombre 1","as"]},{"id":"gcr3R8TG","display":"monocle","typeins":[{"val":"MON+OCLE","mode":"r"}],"cols":["Verre de lunette unique","monocle"]},{"id":"teSedFgc","display":"Neil Armstrong","typeins":[{"val":"^(N[EI]+L)?AR?MSTRONG","mode":"r"}],"cols":["Il a dit \"C'est un petit pas pour [un] homme, [mais] un bond de g\u00e9ant pour l'humanit\u00e9\"","Neil Armstrong"]},{"id":"A2UIJQGS","display":"Dieu","typeins":[{"val":"DIVINITE","mode":"r"},{"val":"DIEU","mode":"r"},{"val":"DE+SSE","mode":"r"}],"cols":["Ce qu'il y a en 1 seul exemplaire dans le monoth\u00e9isme","Dieu"]},{"id":"qGGHXs9g","display":"journal","typeins":[{"val":"JOURNA(L|UX)","mode":"r"},{"val":"MAGAZINE","mode":"r"},{"val":"PER+IODIQUE","mode":"r"},{"val":"MEDIA","mode":"r"},{"val":"INFO","mode":"r"}],"cols":["Ce de quoi l'on peut \"faire la une\"","journal"]},{"id":"RMCJTFx9","display":"anneau de pouvoir","typeins":[{"val":"AN+EAU","mode":"r"}],"cols":["Les elfes en ont 3, les nains 7, les humains 9 l\u00e0 o\u00f9 Sauron en a 1 unique","anneau de pouvoir"]},{"id":"UhUQxTpW","display":"monogamie","typeins":[{"val":"MON+OGAM+I?E","mode":"r"}],"cols":["R\u00e9gime juridique qui autorise un unique contrat de mariage concomitant","monogamie"]},{"id":"Gbp5xQFc","display":"cin\u00e9ma | th\u00e9\u00e2tre","typeins":[{"val":"^TH?EATH?RE","mode":"r"},{"val":"CIN+EMA","mode":"r"},{"val":"FILM","mode":"r"},{"val":"DRAM+ATURGIE","mode":"r"}],"cols":["Domaine dans lequel on retrouve des \"avant-premi\u00e8res\"","cin\u00e9ma | th\u00e9\u00e2tre"]},{"id":"fAaDRt6v","display":"Daft Punk","typeins":[{"val":"DAFTPUNC?K","mode":"r"}],"cols":["Groupe de musique \u00e9lectronique fran\u00e7ais ayant cr\u00e9\u00e9 la chanson \u003Ci\u003EOne more time\u003C\/i\u003E","Daft Punk"]},{"id":"vQX79MNn","display":"Solitaire","typeins":[{"val":"SOLIT+AIRE","mode":"r"}],"cols":["Jeu de plateau \u00e0 1 joueur o\u00f9 l'on d\u00e9place des pions afin de les supprimer","Solitaire"]},{"id":"HRepYGm4","display":"\u003Ci\u003EOne Piece\u003C\/i\u003E","typeins":[{"val":"(ONE|1|UNE)PIE?CE","mode":"r"}],"cols":["Manga o\u00f9 l'on suit Luffy recherchant le tr\u00e9sor ultime afin de devenir roi des pirates","\u003Ci\u003EOne Piece\u003C\/i\u003E"]},{"id":"8u69xvqC","display":"One Direction","typeins":[{"val":"^1D","mode":"r"},{"val":"(ONE|UNE|1)DIR+ECTION","mode":"r"}],"cols":["Boys band embl\u00e9matique des ann\u00e9es 2010 auquel appartenait notamment Harry Styles","One Direction"]},{"id":"dR4xjFKA","display":"grippe {H1N1}","typeins":[{"val":"H1N1","mode":"r"}],"cols":["Sous-type de grippe responsable des grippes espagnoles (1918)  et porcines (2009)","grippe {H1N1}"]},{"id":"cepivIft","display":"Primo Levi","typeins":[{"val":"^(PRIMO)?LEVI","mode":"r"}],"cols":["\u00c9crivain italien portant le pr\u00e9nom Primo et auteur de \u003Ci\u003ESi c'est un homme\u003C\/i\u003E","Primo Levi"]},{"id":"Qu79Afby","display":"\u003Ci\u003E{Ready} {Player} {One}\u003C\/i\u003E","typeins":[{"val":"(R[EA]+DY)?PLAYER(1|UN|ONE)","mode":"r"}],"cols":["Film de Steven Spielberg se d\u00e9roulant dans un monde virtuel assimilable \u00e0 un jeu vid\u00e9o","\u003Ci\u003E{Ready} {Player} {One}\u003C\/i\u003E"]}],"triggers":{},"svg":false,"statHeaders":["Indice","R\u00e9ponse"],"hiddenCols":[],"answerColIdx":1},"commentsData":{"pageType":"quiz","pageId":2268386,"pageOwner":1462516,"pageUrl":"","language":"french","disabled":false},"recommendedTypeins":[],"provider":"ascendeum","showcomment":-1,"suggestedIds":[1022524,1255482,1581894,1955109],"badgePrompt":null},"device":"desktop","language":"french","pageType":"text-game","rawPageType":"game","user":{"url":"phenyleon","uid":2279293,"screenname":"Phenyleon","notifications":4,"numquizzes":68,"numblogs":1,"numpuzzles":4,"timestaken":5204,"pointsObj":{"dutch":{"points":3915,"level":50},"english":{"points":45455,"level":100},"finnish":{"points":9330,"level":63},"french":{"points":17695,"level":72},"german":{"points":9490,"level":63},"italian":{"points":4130,"level":51},"polish":{"points":17105,"level":72},"portuguese":{"points":3820,"level":50},"spanish":{"points":13705,"level":68},"total":{"points":124645,"level":179}},"quizRating":"","commentLikes":[],"subscribedTo":false,"isPremium":false,"quizmail":0,"colorblind":0,"language":"french","quizNomination":false,"spotlight":null,"isjetpunk":0,"hasStudyPack":false,"streak":{"streak":11,"starts":1790395200,"expires":1790481600,"enabled":0,"freezes":0},"hash":"f19b0fc8a46368173f1e98c37e724ac9f38a4dab4c16b0389c523899440725e1"},"supplemental":{"pageCount":10700,"testFlag":918,"newUser":false,"quizzesTaken":0,"isTablet":false,"click":null}};
+    
+  </script>
+  
+  <script type="text/javascript" src="/js/languages/french.js?1789381032"></script>
+<script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+<script type="text/javascript" src="/js/shared.js?1788638561"></script>
+
+<script type="text/javascript" src="/js/text-game.js?1790110588"></script>
+
+
+  
+    <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"item":{"@id":"https://www.jetpunk.com/tags/culture-generale","name":"Culture Générale"}},{"@type":"ListItem","position":2,"item":{"@id":"https://www.jetpunk.com/user-quizzes/1462516/nombre-1-culture-generale","name":"Nombre 1 - Culture générale"}}]}
+  </script>
+    <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-Z8CH48V654" type="text/javascript"></script>
+  <script type="text/javascript">
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-Z8CH48V654', {
+    });
+  </script>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v31edd6df95cf4e85bb4c19e7a9bdbcba1788362987495" integrity="sha512-iIg7k2xntmwu6/uSb5tpc/hySgZc4eoL31yB29W6tJFo2akwjPWcEqnCEdJvGexCL0KEQwVYv5BlowfhVz26hg==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;dcd6aebfe99746b5aede2d39cd9880e1&quot;,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div class="ad-unit-2" style="height: 1px; position: absolute; top: -999px;"></div></body>
