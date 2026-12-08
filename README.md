@@ -1,3 +1,5 @@
+#Cheat code for JetPunk
+
 [Structure]
 - The main code file is 'CheatPunk.py' and contains every method called by the frontend. Other code files are located in 'backend' folder.
 - The app is located in 'dist' folder. Folder 'build' and files 'CheatPunk.spec' & 'CheatPunk_icon' deal with app generation.
