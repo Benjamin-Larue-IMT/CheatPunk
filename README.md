@@ -1,5 +1,6 @@
 [Set-up]
 Before launching the CheatPunk frontend, you have to display the page in the left half of the screen. Also, some keyboard commands used to performs the functions are not suitable with every browser (like Microsoft Edge). Then it is better to open JetPunk on Google Chrome or Firefox.
+pyinstaller --noconsole --onefile --icon="CheatPunk_icon.ico" --add-data "backend;backend" CheatPunk.py
 
 [Frontend]
 The frontend page consists in buttons above and a blank square below. A button is green-colored if the associated function is available for the current state, and red-colored otherwise. When the function associated with a button is processing, the button is yellow-colored and it is advised not to touch anything while it is yellow. The input is managed by the left-side buttons and the output by the right-side buttons :
